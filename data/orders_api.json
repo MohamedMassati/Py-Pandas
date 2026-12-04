@@ -1,0 +1,18 @@
+{
+  "source": "practice-store-api",
+  "count": 12,
+  "data": [
+    {"order_id": 1001, "date": "2025-01-03", "product": "Notebook", "category": "Stationery", "region": "North", "quantity": 3, "unit_price": 4.5, "customer": "Amina"},
+    {"order_id": 1002, "date": "2025-01-05", "product": "Pen", "category": "Stationery", "region": "South", "quantity": 10, "unit_price": 1.25, "customer": "Leo"},
+    {"order_id": 1003, "date": "2025-01-08", "product": "Desk", "category": "Furniture", "region": "West", "quantity": 1, "unit_price": 125.0, "customer": "Noah"},
+    {"order_id": 1004, "date": "2025-01-10", "product": "Chair", "category": "Furniture", "region": "North", "quantity": 2, "unit_price": 48.0, "customer": "Mia"},
+    {"order_id": 1005, "date": "2025-01-12", "product": "Notebook", "category": "Stationery", "region": "East", "quantity": 5, "unit_price": 4.5, "customer": "Leo"},
+    {"order_id": 1006, "date": "2025-01-15", "product": "Lamp", "category": "Home", "region": "West", "quantity": 2, "unit_price": 22.0, "customer": "Amina"},
+    {"order_id": 1007, "date": "2025-01-18", "product": "Desk", "category": "Furniture", "region": "South", "quantity": 1, "unit_price": 125.0, "customer": "Emma"},
+    {"order_id": 1008, "date": "2025-01-20", "product": "Pen", "category": "Stationery", "region": "East", "quantity": 12, "unit_price": 1.25, "customer": "Noah"},
+    {"order_id": 1009, "date": "2025-01-23", "product": "Chair", "category": "Furniture", "region": "North", "quantity": 1, "unit_price": 48.0, "customer": "Leo"},
+    {"order_id": 1010, "date": "2025-01-26", "product": "Lamp", "category": "Home", "region": "South", "quantity": 3, "unit_price": 22.0, "customer": "Mia"},
+    {"order_id": 1011, "date": "2025-01-28", "product": "Notebook", "category": "Stationery", "region": "West", "quantity": 2, "unit_price": 4.5, "customer": "Emma"},
+    {"order_id": 1012, "date": "2025-01-30", "product": "Desk", "category": "Furniture", "region": "East", "quantity": 1, "unit_price": 125.0, "customer": "Amina"}
+  ]
+}
